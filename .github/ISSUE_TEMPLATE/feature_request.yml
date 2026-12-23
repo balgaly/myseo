@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new check or feature
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What stops your site from being found or understood that myseo doesn't catch today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you'd like myseo to do
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to the guideline or documentation the check should follow (Google Search Central, a crawler's docs, WCAG...).

@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.key.json
+service-account*.json
+
+# Your sites and scan results stay local
+myseo.config.json
+.myseo/
+
+npm-debug.log*
+.DS_Store

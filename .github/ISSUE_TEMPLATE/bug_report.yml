@@ -1,0 +1,31 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or MCP tool
+      description: For example `myseo scan https://example.com/` or the `scan_site` tool. Leave out API keys.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or error
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `myseo --version` and `node --version`, and your OS.
+    validations:
+      required: true

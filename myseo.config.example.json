@@ -1,0 +1,17 @@
+{
+  "sites": [
+    {
+      "url": "https://example.com/",
+      "brand": ["Example", "Example App"],
+      "context": "One or two sentences about the business: what it sells, to whom, and what makes it different. Used by the AI review and page drafts.",
+      "pages": ["/", "/pricing", "/blog"],
+      "gscProperty": "sc-domain:example.com",
+      "questions": [
+        "What is the best tool for <what you do> for <who you serve>?",
+        "<Your category> alternatives to <a known competitor>",
+        "How do I <problem your product solves>?"
+      ],
+      "providers": ["openai", "anthropic", "gemini", "perplexity"]
+    }
+  ]
+}
